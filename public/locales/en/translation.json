@@ -1,0 +1,75 @@
+{
+  "common": {
+    "update": "Update",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "back": "Back",
+    "loading": "Loading..."
+  },
+  "navbar": {
+    "toContacts": "Contacts",
+    "toHome": "Home",
+    "toCreate": "Create Contact"
+  },
+  "error": {
+    "unkown": "Unkown",
+    "unexpected": "An unexpected error occurred.",
+    "contactIdMissing": "Contact ID is missing",
+    "contactIdInvalid": "Invalid Contact ID",
+    "invalidPhone": "Invalid phone number format. Please use 10-15 digits, optional + at the start."
+  },
+  "homePage": {
+    "welcome": "Welcome to the Home Page"
+  },
+  "contactsPage": {
+    "contacts": "Contacts list",
+    "contactNotFound": "No contact found.",
+    "contactsNotFound": "No contacts found.",
+    "details": "Contact Details",
+    "email": "Email:",
+    "phone": "Phone Number:",
+    "birthdate": "Birthdate:",
+    "address": "Address:",
+    "notes": "Notes",
+    "noNotes": "No notes added",
+    "addNewNote": "Add new note"
+  },
+  "contactForm": {
+    "update": "Update Contact",
+    "create": "Create Contact",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "birthdate": "Birthdate",
+    "address": "Address"
+  },
+  "contactFilter": {
+    "name": "Name",
+    "email": "Email",
+    "birthdateBefore": "Birthdate before",
+    "birthdateAfter": "Birthdate after",
+    "search": "Search"
+  },
+  "noteFrom": {
+    "addNewNote": "New note",
+    "noteContent": "Content",
+    "create": "Create Note"
+  },
+  "lng": {
+    "hu": "Hungarian",
+    "ro": "Romanian",
+    "en": "English"
+  },
+  "theme": {
+    "light": "Light Theme",
+    "dark": "Dark Theme",
+    "water": "Water Theme"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "username": "Username",
+    "password": "Password",
+    "fail": "Login failed. Please try again."
+  }
+}

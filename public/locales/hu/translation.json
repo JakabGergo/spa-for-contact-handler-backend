@@ -1,0 +1,75 @@
+{
+  "common": {
+    "update": "Frissítés",
+    "delete": "Törlés",
+    "cancel": "Mégse",
+    "back": "Vissza",
+    "loading": "Betöltés..."
+  },
+  "navbar": {
+    "toContacts": "Kapcsolatok megtekintése",
+    "toHome": "Főoldal",
+    "toCreate": "Kapcsolat létrehozása"
+  },
+  "error": {
+    "unkown": "Ismeretlen",
+    "unexpected": "Váratlan hiba történt.",
+    "contactIdMissing": "Hiányzik a kontakt azonosító",
+    "contactIdInvalid": "Érvénytelen kontakt azonosító",
+    "invalidPhone": "Érvénytelen telefonszám formátum. Használjon 10-15 számjegyet, opcionális + jellel az elején."
+  },
+  "homePage": {
+    "welcome": "Üdvözlünk a főoldalon"
+  },
+  "contactsPage": {
+    "contacts": "Kapcsolatok listája",
+    "contactNotFound": "Nem található kapcsolat.",
+    "contactsNotFound": "Nem találhatók kapcsolatok.",
+    "details": "Kapcsolat részletei",
+    "email": "Email:",
+    "phone": "Telefonszám:",
+    "birthdate": "Születési dátum:",
+    "address": "Cím:",
+    "notes": "Jegyzetek",
+    "noNotes": "Nincsenek jegyzetek",
+    "addNewNote": "Új jegyzet"
+  },
+  "contactForm": {
+    "update": "Kapcsolat frissítése",
+    "create": "Kapcsolat létrehozása",
+    "name": "Név",
+    "email": "Email",
+    "phone": "Telefonszám",
+    "birthdate": "Születési dátum",
+    "address": "Cím"
+  },
+  "contactFilter": {
+    "name": "Név",
+    "email": "Email",
+    "birthdateBefore": "Születési dátum előtt",
+    "birthdateAfter": "Születési dátum után",
+    "search": "Keresés"
+  },
+  "noteFrom": {
+    "addNewNote": "Új jegyzet",
+    "noteContent": "Tartalom",
+    "create": "Jegyzet létrehozása"
+  },
+  "lng": {
+    "hu": "Magyar",
+    "ro": "Román",
+    "en": "Angol"
+  },
+  "theme": {
+    "light": "Világos téma",
+    "dark": "Sötét téma",
+    "water": "Víztéma"
+  },
+  "auth": {
+    "login": "Bejelentkezés",
+    "logout": "Kijelentkezés",
+    "username": "Felhasználónév",
+    "password": "Jelszó",
+    "fail": "Sikertelen bejelentkezés. Próbáld újra."
+  }
+}

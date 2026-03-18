@@ -1,0 +1,75 @@
+{
+  "common": {
+    "update": "Actualizează",
+    "delete": "Șterge",
+    "cancel": "Anulează",
+    "back": "Înapoi",
+    "loading": "Se încarcă..."
+  },
+  "navbar": {
+    "toContacts": "Contacte",
+    "toHome": "Acasă",
+    "toCreate": "Creează Contact"
+  },
+  "error": {
+    "unkown": "Necunoscut",
+    "unexpected": "A apărut o eroare neașteptată.",
+    "contactIdMissing": "Lipsește ID-ul contactului",
+    "contactIdInvalid": "ID-ul contactului este invalid",
+    "invalidPhone": "Format de număr de telefon invalid. Utilizați 10-15 cifre, opțional + la început."
+  },
+  "homePage": {
+    "welcome": "Bine ai venit pe pagina principală"
+  },
+  "contactsPage": {
+    "contacts": "Contacte",
+    "contactNotFound": "Nu s-a găsit niciun contact.",
+    "contactsNotFound": "Nu s-au găsit contacte.",
+    "details": "Detalii Contact",
+    "email": "Email:",
+    "phone": "Număr de Telefon:",
+    "birthdate": "Data Nașterii:",
+    "address": "Adresă:",
+    "notes": "Note",
+    "noNotes": "Nu există note",
+    "addNewNote": "Notă nouă"
+  },
+  "contactForm": {
+    "update": "Actualizează Contact",
+    "create": "Creează Contact",
+    "name": "Nume",
+    "email": "Email",
+    "phone": "Număr de Telefon",
+    "birthdate": "Data Nașterii",
+    "address": "Adresă"
+  },
+  "contactFilter": {
+    "name": "Nume",
+    "email": "Email",
+    "birthdateBefore": "Data nașterii înainte de",
+    "birthdateAfter": "Data nașterii după",
+    "search": "Caută"
+  },
+  "noteFrom": {
+    "addNewNote": "Notă nouă",
+    "noteContent": "Conținut",
+    "create": "Creează Notă"
+  },
+  "lng": {
+    "hu": "Maghiar",
+    "ro": "Român",
+    "en": "Engleză"
+  },
+  "theme": {
+    "light": "Temă deschisă",
+    "dark": "Temă întunecată",
+    "water": "Temă acvatică"
+  },
+  "auth": {
+    "login": "Autentificare",
+    "logout": "Deconectare",
+    "username": "Nume utilizator",
+    "password": "Parolă",
+    "fail": "Autentificarea a eșuat. Vă rugăm să încercați din nou."
+  }
+}
